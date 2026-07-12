@@ -1,0 +1,75 @@
+body {
+    background-color: #eef5f9;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.main-card {
+    background: #ffffff;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.btn-add {
+    background-color: #5591f5;
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 20px;
+}
+
+.btn-add:hover {
+    background-color: #4b6bfb;
+    color: white;
+}
+
+.btn-action {
+    background-color: #5591f5;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.btn-action:hover {
+    background-color: #4b6bfb;
+    color: white;
+}
+
+.array-display {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+    min-height: 54px;
+}
+
+.number-icon {
+    background-color: #5591f5;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.result-box {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 10px 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+#inputNum, #index1, #index2 {
+    background-color: #f4f6f8;
+}
+
+#inputNum {
+    max-width: 300px;
+}
